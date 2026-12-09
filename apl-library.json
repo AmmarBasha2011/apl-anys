@@ -1,20 +1,20 @@
 {
-  "name": "anys",
-  "package": "anys",
-  "version": "1.0.0",
-  "title": "مكتبة anys — مكتبة anys للغة APL للغة APL",
-  "description": "مكتبة anys للغة APL. كلمات عربية للغة APL تلف حزمة anys.",
-  "entry": "anys_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "anys"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "anys"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-anys"
+ "name": "anys",
+ "package": "anys",
+ "version": "1.0.0",
+ "title": "مكتبة anys للغة APL",
+ "description": "مكتبة anys للغة APL. كلمات عربية للغة APL تلف حزمة anys.",
+ "entry": "anys_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "anys"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "anys"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-anys"
 }
