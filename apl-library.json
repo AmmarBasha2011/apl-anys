@@ -3,7 +3,7 @@
  "package": "anys",
  "version": "1.0.0",
  "title": "مكتبة anys للغة APL",
- "description": "مكتبة anys للغة APL. كلمات عربية للغة APL تلف حزمة anys.",
+ "description": "مطابقات جاهزة لاختبارات pytest بأسماء عربية: مقارنة القيم بأكبر من وأكبر من أو يساوي.",
  "entry": "anys_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
